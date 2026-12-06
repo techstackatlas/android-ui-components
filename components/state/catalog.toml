@@ -1,0 +1,62 @@
+id = "state"
+title = "State"
+icon = "tune"
+order = 100
+summary = "How a screen remembers things and changes when the user taps or types."
+
+[[components]]
+id = "counter"
+title = "Counter"
+summary = "Remember a number and change it"
+purpose = "State is a value that can change while the app runs. When it changes, Compose draws the screen again with the new value. remember keeps the value between redraws, and mutableIntStateOf makes it something Compose watches."
+when = [
+  "Any number that changes when the user taps: likes, items in a cart, steps.",
+  "Your very first Compose state: it is the smallest example there is.",
+]
+avoid = [
+  "A plain var without remember: it resets on every redraw.",
+]
+docs = "https://developer.android.com/develop/ui/compose/state"
+file = "State.kt"
+variants = [
+  { id = "plus-minus", title = "Plus and minus", function = "CounterStateSample", note = "Two buttons change a remembered number.", xml = "xml/counter.xml" },
+]
+
+[[components]]
+id = "react-to-input"
+title = "Reacting to the user"
+summary = "Show, hide or echo what people do"
+purpose = "The screen is a picture of your state. Change the state and the picture changes. An if around a composable shows or hides it, and a text field can write its text back into state so other parts can use it."
+when = [
+  "Show or hide details with a button, using an if.",
+  "Echo typed text, like a greeting that uses the name field.",
+  "Swap an icon or a label when something is switched on or off, like a like button.",
+]
+avoid = [
+  "Changing views by hand: change the state and let Compose redraw.",
+]
+docs = "https://developer.android.com/develop/ui/compose/state"
+file = "State.kt"
+variants = [
+  { id = "show-hide", title = "Show and hide", function = "ShowHideTextSample", note = "An if decides whether the text is drawn." },
+  { id = "echo", title = "Echo typed text", function = "GreetingEchoSample", note = "The text field and the greeting share one state." },
+  { id = "like-toggle", title = "Like toggle", function = "LikeToggleSample", note = "The heart icon and its label follow a true or false state." },
+]
+
+[[components]]
+id = "state-hoisting"
+title = "State hoisting"
+summary = "Keep state in the parent"
+purpose = "State hoisting means moving the state up to the parent and passing it down. The child shows the value it is given and calls a function when something happens. That makes the child easy to reuse and to test."
+when = [
+  "Two composables need the same value.",
+  "You want a reusable component that does not decide for itself what the value is.",
+]
+avoid = [
+  "Hoisting everything: keep small details, like whether a menu is open, inside the component.",
+]
+docs = "https://developer.android.com/develop/ui/compose/state"
+file = "State.kt"
+variants = [
+  { id = "counter", title = "Stateless counter", function = "StateHoistingSample", note = "The child gets count and onIncrement; the parent owns the state." },
+]

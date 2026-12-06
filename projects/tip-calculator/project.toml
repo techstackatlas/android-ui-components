@@ -1,0 +1,22 @@
+title = "Tip calculator"
+icon = "tune"
+order = 10
+level = "Beginner"
+summary = "Type a bill, pick a tip percentage and see the tip and total update as you change them"
+file = "TipCalculatorScreen.kt"
+function = "TipCalculatorScreen"
+learn = [
+  "Keep what the user types in state with rememberSaveable.",
+  "Calculate results from state so the screen updates by itself.",
+  "Show a number keyboard with KeyboardOptions.",
+  "Pick one option from a few with FilterChip.",
+]
+uses = ["Scaffold", "TopAppBar", "OutlinedTextField", "FilterChip", "Switch", "Card", "Text"]
+steps = [
+  "Start with a Scaffold and a TopAppBar.",
+  "Add three state values: the bill, the tip percentage and the round-up switch.",
+  "Add an OutlinedTextField with a decimal number keyboard for the bill.",
+  "Add a FilterChip for 10, 15 and 20 percent, and a Switch for rounding up.",
+  "Calculate the tip and total from the state.",
+  "Show the two results in a Card with a small ResultRow helper.",
+]

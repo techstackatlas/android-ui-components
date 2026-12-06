@@ -1,0 +1,365 @@
+{
+ "column/basic": {
+  "type": "column",
+  "padding": 16,
+  "children": [
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "First"
+     }
+    ],
+    "fill": true,
+    "height": 48,
+    "radius": 8
+   },
+   {
+    "type": "box",
+    "color": "secondaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Second"
+     }
+    ],
+    "fill": true,
+    "height": 48,
+    "radius": 8
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Third"
+     }
+    ],
+    "fill": true,
+    "height": 48,
+    "radius": 8
+   }
+  ]
+ },
+ "column/centered": {
+  "type": "column",
+  "fill": true,
+  "height": 200,
+  "padding": 16,
+  "justify": "spaceEvenly",
+  "crossAlign": "center",
+  "children": [
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Title"
+     }
+    ],
+    "width": 120,
+    "height": 40,
+    "radius": 8
+   },
+   {
+    "type": "box",
+    "color": "secondaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Subtitle"
+     }
+    ],
+    "width": 200,
+    "height": 40,
+    "radius": 8
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "OK"
+     }
+    ],
+    "width": 80,
+    "height": 40,
+    "radius": 8
+   }
+  ]
+ },
+ "row/basic": {
+  "type": "row",
+  "padding": 16,
+  "gap": 8,
+  "children": [
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "A"
+     }
+    ],
+    "width": 64,
+    "height": 64,
+    "radius": 8
+   },
+   {
+    "type": "box",
+    "color": "secondaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "B"
+     }
+    ],
+    "width": 64,
+    "height": 64,
+    "radius": 8
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "C"
+     }
+    ],
+    "width": 64,
+    "height": 64,
+    "radius": 8
+   }
+  ]
+ },
+ "row/space-between": {
+  "type": "row",
+  "fill": true,
+  "padding": 16,
+  "justify": "spaceBetween",
+  "crossAlign": "center",
+  "children": [
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Back"
+     }
+    ],
+    "width": 48,
+    "height": 48,
+    "radius": 8
+   },
+   {
+    "type": "text",
+    "text": "Settings",
+    "style": "titleMedium"
+   },
+   {
+    "type": "box",
+    "color": "secondaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Save"
+     }
+    ],
+    "width": 48,
+    "height": 48,
+    "radius": 8
+   }
+  ]
+ },
+ "box/overlay": {
+  "type": "box",
+  "padding": 16,
+  "children": [
+   {
+    "type": "box",
+    "width": 140,
+    "height": 140,
+    "radius": 16,
+    "color": "primaryContainer"
+   },
+   {
+    "type": "box",
+    "margin": 40,
+    "width": 100,
+    "height": 100,
+    "radius": 16,
+    "color": "tertiary",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "On top",
+      "textColor": "onTertiary"
+     }
+    ]
+   }
+  ]
+ },
+ "box/alignment": {
+  "type": "box",
+  "fill": true,
+  "height": 128,
+  "margin": 16,
+  "radius": 16,
+  "color": "surfaceVariant",
+  "children": [
+   {
+    "type": "text",
+    "text": "Top start",
+    "align": "topStart",
+    "padding": 8
+   },
+   {
+    "type": "text",
+    "text": "Center",
+    "align": "center"
+   },
+   {
+    "type": "text",
+    "text": "Bottom end",
+    "align": "bottomEnd",
+    "padding": 8
+   }
+  ]
+ },
+ "weight/row": {
+  "type": "row",
+  "fill": true,
+  "padding": 16,
+  "children": [
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "1"
+     }
+    ],
+    "flex": 1,
+    "height": 56
+   },
+   {
+    "type": "box",
+    "color": "secondaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "2"
+     }
+    ],
+    "flex": 2,
+    "height": 56
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "1"
+     }
+    ],
+    "flex": 1,
+    "height": 56
+   }
+  ]
+ },
+ "spacing/spaced-by": {
+  "type": "column",
+  "padding": 16,
+  "gap": 12,
+  "children": [
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Name"
+     }
+    ],
+    "fill": true,
+    "height": 40,
+    "radius": 8
+   },
+   {
+    "type": "box",
+    "color": "secondaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Email"
+     }
+    ],
+    "fill": true,
+    "height": 40,
+    "radius": 8
+   },
+   {
+    "type": "box",
+    "color": "tertiaryContainer",
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Password"
+     }
+    ],
+    "fill": true,
+    "height": 40,
+    "radius": 8
+   }
+  ]
+ },
+ "spacing/spacer-padding": {
+  "type": "column",
+  "margin": 16,
+  "color": "surfaceVariant",
+  "padding": 16,
+  "children": [
+   {
+    "type": "text",
+    "text": "Padding is the space inside",
+    "style": "titleSmall"
+   },
+   {
+    "type": "spacer",
+    "height": 24
+   },
+   {
+    "type": "text",
+    "text": "A Spacer adds a gap of 24 dp above this line"
+   }
+  ]
+ }
+}

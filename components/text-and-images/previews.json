@@ -1,0 +1,158 @@
+{
+ "text/styles": {
+  "type": "column",
+  "padding": 16,
+  "gap": 8,
+  "children": [
+   {
+    "type": "text",
+    "text": "Welcome back",
+    "style": "headlineMedium"
+   },
+   {
+    "type": "text",
+    "text": "Your lessons for today",
+    "style": "titleMedium"
+   },
+   {
+    "type": "text",
+    "text": "Pick up where you stopped and finish your first app.",
+    "style": "bodyMedium"
+   },
+   {
+    "type": "text",
+    "text": "Updated 2 minutes ago",
+    "style": "labelSmall"
+   }
+  ]
+ },
+ "text/bold-colour": {
+  "type": "column",
+  "padding": 16,
+  "gap": 8,
+  "children": [
+   {
+    "type": "text",
+    "text": "Lesson complete!",
+    "weight": "bold"
+   },
+   {
+    "type": "text",
+    "text": "Great job, keep going",
+    "textColor": "primary"
+   },
+   {
+    "type": "text",
+    "text": "Something went wrong",
+    "textColor": "error",
+    "weight": "semibold"
+   }
+  ]
+ },
+ "text/ellipsis": {
+  "type": "text",
+  "text": "Android Studio is the official tool for building apps. It has an editor, an emulator and everything else you need to ship your first app.",
+  "padding": 16,
+  "maxLines": 2
+ },
+ "icon/basic": {
+  "type": "row",
+  "padding": 16,
+  "gap": 16,
+  "children": [
+   {
+    "type": "icon",
+    "icon": "home"
+   },
+   {
+    "type": "icon",
+    "icon": "favorite"
+   },
+   {
+    "type": "icon",
+    "icon": "settings"
+   }
+  ]
+ },
+ "icon/tint-size": {
+  "type": "row",
+  "padding": 16,
+  "gap": 16,
+  "crossAlign": "center",
+  "children": [
+   {
+    "type": "icon",
+    "icon": "star",
+    "tint": "primary",
+    "size": 24
+   },
+   {
+    "type": "icon",
+    "icon": "star",
+    "tint": "tertiary",
+    "size": 48
+   }
+  ]
+ },
+ "image/vector": {
+  "type": "icon",
+  "icon": "person",
+  "tint": "onPrimaryContainer",
+  "size": 64,
+  "margin": 16,
+  "color": "primaryContainer",
+  "radius": 16,
+  "padding": 16
+ },
+ "avatar/initials": {
+  "type": "box",
+  "margin": 16,
+  "width": 56,
+  "height": 56,
+  "shape": "circle",
+  "color": "primary",
+  "contentAlign": "center",
+  "children": [
+   {
+    "type": "text",
+    "text": "AK",
+    "textColor": "onPrimary",
+    "weight": "bold"
+   }
+  ]
+ },
+ "avatar/icon-row": {
+  "type": "row",
+  "padding": 16,
+  "crossAlign": "center",
+  "children": [
+   {
+    "type": "icon",
+    "icon": "person",
+    "tint": "onSecondaryContainer",
+    "size": 28,
+    "color": "secondaryContainer",
+    "shape": "circle",
+    "padding": 10
+   },
+   {
+    "type": "column",
+    "padding": {
+     "start": 12
+    },
+    "children": [
+     {
+      "type": "text",
+      "text": "Asha Kumar",
+      "style": "titleMedium"
+     },
+     {
+      "type": "text",
+      "text": "Android learner",
+      "style": "bodySmall"
+     }
+    ]
+   }
+  ]
+ }
+}

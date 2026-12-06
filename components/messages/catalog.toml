@@ -1,0 +1,66 @@
+id = "messages"
+title = "Messages and progress"
+icon = "notifications"
+order = 90
+summary = "Dialogs, snackbars and progress indicators that tell people what is going on."
+
+[[components]]
+id = "alert-dialog"
+title = "Alert dialog"
+summary = "Ask a question that needs an answer"
+purpose = "An alert dialog pops up over the screen and asks the user to decide something. It has a title, a short message and one or two buttons. Nothing else can be tapped until the user answers."
+when = [
+  "Ask before something that cannot be undone, like deleting a photo.",
+  "Ask whether to save changes before leaving a screen.",
+]
+avoid = [
+  "Simple news such as Photo saved: use a snackbar instead.",
+  "Buttons called OK and Cancel: say what really happens, like Save or Discard.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/dialog"
+file = "Messages.kt"
+variants = [
+  { id = "save-changes", title = "Save changes", function = "SaveChangesDialogSample", note = "Title, message and two text buttons.", window = true },
+  { id = "delete-icon", title = "With icon", function = "DeleteIconDialogSample", note = "An icon above the title shows what the question is about.", window = true },
+]
+
+[[components]]
+id = "snackbar"
+title = "Snackbar"
+summary = "A short message at the bottom"
+purpose = "A snackbar shows a quick message at the bottom of the screen and goes away by itself. It can have one action button, like Undo. The Snackbar composable is the message itself; a SnackbarHost shows it for you."
+when = [
+  "Tell people that something worked, like Photo saved to gallery.",
+  "Offer Undo right after a delete.",
+]
+avoid = [
+  "Important questions: the snackbar disappears, so use a dialog.",
+  "Long messages: keep it to one short line.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/snackbar"
+file = "Messages.kt"
+variants = [
+  { id = "with-action", title = "With action", function = "SnackbarWithActionSample", note = "The action button sits on the right." },
+  { id = "simple", title = "Message only", function = "SimpleSnackbarSample", note = "Just a short line of text." },
+]
+
+[[components]]
+id = "progress-indicator"
+title = "Progress indicator"
+summary = "Show that something is loading"
+purpose = "A progress indicator tells people that the app is working. Use a fixed progress value when you know how far along it is, and no value when you do not. It comes as a circle or as a bar."
+when = [
+  "Use a bar for downloads and uploads where you know the percentage.",
+  "Use the version without a value for loading a list when you cannot tell how long it takes.",
+]
+avoid = [
+  "Spinners that never end: show an error if loading fails.",
+  "Showing both a circle and a bar for the same task.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/progress"
+file = "Messages.kt"
+variants = [
+  { id = "circular", title = "Circular", function = "CircularProgressSample", note = "A circle filled to 70 percent.", xml = "xml/progress_circular.xml" },
+  { id = "linear", title = "Linear", function = "LinearProgressSample", note = "A bar filled to 40 percent.", xml = "xml/progress_linear.xml" },
+  { id = "indeterminate", title = "Indeterminate", function = "LoadingProgressSample", note = "No value: the bar keeps moving.", xml = "xml/progress_indeterminate.xml" },
+]

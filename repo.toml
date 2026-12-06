@@ -1,0 +1,8 @@
+# Where the catalog links to. Set public = true once the GitHub repository is public: the course app shows
+# "View on GitHub" links only then.
+name = "android-ui-components"
+url = "https://github.com/techstackatlas/android-ui-components"
+branch = "main"
+public = false
+app_name = "Learn Studio Codes for Android"
+play_url = "https://play.google.com/store/apps/details?id=com.AndroidStudioApps.Codes"

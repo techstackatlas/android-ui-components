@@ -1,0 +1,38 @@
+title = "Your first project"
+icon = "android"
+order = 10
+summary = "Create a project and find your way around its files"
+
+[[items]]
+id = "new-project"
+title = "New Project wizard"
+what = "The wizard that creates a ready-to-run app: it writes the Gradle files, the manifest, a theme and a first screen for you."
+when = ["Starting any new app or practice project."]
+how = ["Click New Project on the Welcome screen (or File › New › New Project).", "Pick Empty Activity: it's a Jetpack Compose app with one screen.", "Give it a name and a package name such as com.yourname.notes, keep Kotlin and the suggested minimum SDK, and click Finish.", "Wait for the first Gradle sync to end before you change anything."]
+docs = "https://developer.android.com/studio/projects/create-project"
+
+[[items]]
+id = "project-window"
+title = "The Project window"
+what = "The file tree on the left. Its Android view groups files by what they are (manifests, kotlin+java, res, Gradle Scripts) instead of folders on disk."
+when = ["Opening a file, adding a new screen or resource, or finding where something lives."]
+how = ["Open or close it with the Project button on the left edge.", "Keep the Android view selected at the top of the window while you learn.", "Right-click a package to add a Kotlin file, or res to add a resource."]
+shortcut = "Alt+1"
+shortcut_mac = "⌘1"
+docs = "https://developer.android.com/studio/projects"
+
+[[items]]
+id = "key-files"
+title = "The files that matter"
+what = "MainActivity.kt starts your app and shows its first screen. AndroidManifest.xml lists the app's activities and permissions. res holds pictures, texts and icons. build.gradle.kts says which libraries the app uses."
+when = ["Your first day with any project: these four places are where almost every change starts."]
+how = ["Open MainActivity.kt and find setContent { }: that's where your UI begins.", "Open AndroidManifest.xml to see the app's name, icon and launcher activity.", "Open app/build.gradle.kts and look at the dependencies { } block."]
+docs = "https://developer.android.com/studio/projects"
+
+[[items]]
+id = "gradle-sync"
+title = "Gradle sync"
+what = "Gradle builds your app. A sync reads the Gradle files again and downloads what's missing, so Android Studio knows your libraries."
+when = ["After you change a build.gradle.kts or libs.versions.toml file (a yellow bar asks you to sync)."]
+how = ["Click Sync Now in the yellow bar, or the elephant button in the toolbar.", "Watch the Build window at the bottom: green means done, red shows the error."]
+docs = "https://developer.android.com/build"

@@ -1,0 +1,40 @@
+title = "The editor and Preview"
+icon = "code"
+order = 20
+summary = "Write code faster and see your screen while you type"
+
+[[items]]
+id = "tabs"
+title = "Editor tabs"
+what = "Every file you open gets a tab at the top of the editor. You can split the editor to see two files side by side."
+when = ["Working on a screen and its data at the same time."]
+how = ["Click a tab to switch files; middle-click (or the ×) to close it.", "Right-click a tab and choose Split Right to see two files at once.", "Press Ctrl+E (⌘E on Mac) for the list of recent files."]
+docs = "https://developer.android.com/studio/intro/user-interface"
+
+[[items]]
+id = "preview"
+title = "Split view and Compose Preview"
+what = "Shows the screen your Compose code draws, next to the code, without running the app. Every function marked @Preview gets a picture."
+when = ["Designing a screen: change a padding or colour and see it after a quick build."]
+how = ["Open a Kotlin file with a @Preview function.", "Click Split at the top right of the editor.", "Click Build & Refresh when the preview asks for it."]
+docs = "https://developer.android.com/develop/ui/compose/tooling/previews"
+
+[[items]]
+id = "completion"
+title = "Code completion"
+what = "Suggestions while you type: functions, parameters and imports. Pick one and Android Studio writes the rest, and adds the import."
+when = ["All the time, especially when you don't remember a function's exact name."]
+how = ["Start typing, for example Butt, and pick Button from the list with Enter.", "Press the shortcut to show suggestions on purpose."]
+shortcut = "Ctrl+Space"
+shortcut_mac = "⌃Space"
+docs = "https://developer.android.com/studio/write"
+
+[[items]]
+id = "quick-fix"
+title = "Quick fixes"
+what = "When code is red or underlined, Android Studio usually knows a fix: add a missing import, create a function, or change a type."
+when = ["A name is red (often a missing import), or a yellow warning appears."]
+how = ["Put the cursor on the red or yellow code.", "Press the shortcut and pick the fix, such as Import."]
+shortcut = "Alt+Enter"
+shortcut_mac = "⌥↩"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"

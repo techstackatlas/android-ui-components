@@ -1,0 +1,22 @@
+title = "To-do list"
+icon = "checklist"
+order = 30
+level = "Beginner"
+summary = "Add tasks, tick them off, delete them and see how many are left, all in one small list screen"
+file = "TodoListScreen.kt"
+function = "TodoListScreen"
+learn = [
+  "Show a list of items with LazyColumn and items().",
+  "Change a list by making a new list, never by editing the old one.",
+  "Style a row by its state, for example a line-through for done tasks.",
+  "Count things from the state, like the tasks that are left.",
+]
+uses = ["Scaffold", "TopAppBar", "OutlinedTextField", "Button", "LazyColumn", "Checkbox", "IconButton", "Text"]
+steps = [
+  "Make a Task data class and keep the list in rememberSaveable state.",
+  "Add a Row with a TextField and an Add button that appends a new task.",
+  "Show the tasks in a LazyColumn, with a key for each row.",
+  "Give each row a Checkbox and a line-through when the task is done.",
+  "Add a delete IconButton that removes the task from the list.",
+  "Show how many tasks are left above the list.",
+]

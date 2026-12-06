@@ -1,0 +1,74 @@
+title = "Shortcuts for beginners"
+icon = "keyboard"
+order = 60
+summary = "Seven keys that make Android Studio feel easy"
+
+[[items]]
+id = "search-everywhere"
+title = "Search Everywhere"
+what = "Find any file, class, setting or action by typing part of its name."
+when = ["You know what you want but not where it is."]
+how = ["Press Shift twice, type a name such as MainActivity, press Enter."]
+shortcut = "Shift Shift"
+shortcut_mac = "⇧⇧"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "completion"
+title = "Show suggestions"
+what = "Opens code completion on purpose."
+when = ["The suggestion list closed, or you want to see what's possible here."]
+how = ["Press the shortcut where you're typing."]
+shortcut = "Ctrl+Space"
+shortcut_mac = "⌃Space"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "fix"
+title = "Fix it"
+what = "Shows quick fixes for the code under the cursor."
+when = ["Something is red or underlined."]
+how = ["Press the shortcut and pick a fix."]
+shortcut = "Alt+Enter"
+shortcut_mac = "⌥↩"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "comment"
+title = "Comment a line"
+what = "Turns the line (or the selection) into a comment, or back."
+when = ["Switching a piece of code off for a moment to test something."]
+how = ["Put the cursor on the line, or select lines, and press the shortcut."]
+shortcut = "Ctrl+/"
+shortcut_mac = "⌘/"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "duplicate"
+title = "Duplicate a line"
+what = "Copies the current line (or selection) right below it."
+when = ["Making a second Text or Button like the first one."]
+how = ["Press the shortcut on the line you want to copy."]
+shortcut = "Ctrl+D"
+shortcut_mac = "⌘D"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "reformat"
+title = "Reformat code"
+what = "Fixes indentation and spacing in the whole file."
+when = ["Your code looks messy after copying and pasting."]
+how = ["Press the shortcut in the file."]
+shortcut = "Ctrl+Alt+L"
+shortcut_mac = "⌘⌥L"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"
+
+[[items]]
+id = "run"
+title = "Run the app"
+what = "Builds and starts the app on the selected device."
+when = ["Trying what you just wrote."]
+how = ["Press the shortcut, or click the green ▶ in the toolbar."]
+shortcut = "Shift+F10"
+shortcut_mac = "⌃R"
+docs = "https://developer.android.com/studio/intro/keyboard-shortcuts"

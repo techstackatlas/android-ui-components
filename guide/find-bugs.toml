@@ -1,0 +1,32 @@
+title = "Find and fix bugs"
+icon = "bug_report"
+order = 40
+summary = "Read errors, use the log and pause your app to see what's wrong"
+
+[[items]]
+id = "build-errors"
+title = "Build errors"
+what = "When the app doesn't build, the Build window at the bottom lists each error with the file and line."
+when = ["The Run button fails, or a red message appears after a sync."]
+how = ["Open the Build window and click the first error: later ones are often caused by it.", "Click the file link to jump to the line; Alt+Enter (⌥↩) often fixes it."]
+docs = "https://developer.android.com/studio/run"
+
+[[items]]
+id = "logcat"
+title = "Logcat"
+what = "The log of the running app: your own messages, and the red stack trace when the app crashes."
+when = ["The app closes by itself (a crash).", "You want to check that some code ran, and with which values."]
+how = ["Write Log.d(\"Notes\", \"Saved $title\") in your code.", "Open Logcat at the bottom and type tag:Notes in its search bar.", "After a crash, look for FATAL EXCEPTION and click the first line from your own code."]
+shortcut = "Alt+6"
+shortcut_mac = "⌘6"
+docs = "https://developer.android.com/studio/debug/logcat"
+
+[[items]]
+id = "breakpoints"
+title = "Breakpoints"
+what = "A red dot that pauses the app on a line, so you can look at every variable at that moment."
+when = ["A value is wrong and you want to see it step by step."]
+how = ["Click in the gutter left of a line number: a red dot appears.", "Start the app with the Debug button (the bug icon) instead of Run.", "When it stops, look at the Variables panel; press F8 to go to the next line."]
+shortcut = "Ctrl+F8"
+shortcut_mac = "⌘F8"
+docs = "https://developer.android.com/studio/debug"

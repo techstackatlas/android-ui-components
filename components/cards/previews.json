@@ -1,0 +1,115 @@
+{
+ "card/filled": {
+  "type": "card",
+  "variant": "filled",
+  "fill": true,
+  "margin": 16,
+  "child": {
+   "type": "column",
+   "padding": 16,
+   "children": [
+    {
+     "type": "text",
+     "text": "Weekly summary",
+     "style": "titleMedium"
+    },
+    {
+     "type": "text",
+     "text": "You finished 4 lessons this week."
+    }
+   ]
+  }
+ },
+ "card/elevated": {
+  "type": "card",
+  "variant": "elevated",
+  "fill": true,
+  "margin": 16,
+  "child": {
+   "type": "column",
+   "padding": 16,
+   "children": [
+    {
+     "type": "text",
+     "text": "Next lesson",
+     "style": "titleMedium"
+    },
+    {
+     "type": "text",
+     "text": "Building your first layout"
+    }
+   ]
+  }
+ },
+ "card/outlined": {
+  "type": "card",
+  "variant": "outlined",
+  "fill": true,
+  "margin": 16,
+  "child": {
+   "type": "column",
+   "padding": 16,
+   "children": [
+    {
+     "type": "text",
+     "text": "Tip of the day",
+     "style": "titleMedium"
+    },
+    {
+     "type": "text",
+     "text": "Use remember to keep state."
+    }
+   ]
+  }
+ },
+ "profile-card/initials": {
+  "type": "card",
+  "fill": true,
+  "child": {
+   "type": "column",
+   "fill": true,
+   "padding": 20,
+   "crossAlign": "center",
+   "children": [
+    {
+     "type": "box",
+     "width": 64,
+     "height": 64,
+     "shape": "circle",
+     "color": "primary",
+     "contentAlign": "center",
+     "children": [
+      {
+       "type": "text",
+       "text": "AL",
+       "textColor": "onPrimary",
+       "style": "titleLarge"
+      }
+     ]
+    },
+    {
+     "type": "spacer",
+     "height": 12
+    },
+    {
+     "type": "text",
+     "text": "Ada Lovelace",
+     "style": "titleMedium"
+    },
+    {
+     "type": "text",
+     "text": "Android learner",
+     "textColor": "onSurfaceVariant"
+    },
+    {
+     "type": "spacer",
+     "height": 12
+    },
+    {
+     "type": "button",
+     "text": "Follow"
+    }
+   ]
+  }
+ }
+}

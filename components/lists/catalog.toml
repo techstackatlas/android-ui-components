@@ -1,0 +1,79 @@
+id = "lists"
+title = "Lists"
+icon = "view_list"
+order = 60
+summary = "Scrolling lists, rows with icons, horizontal chips and grids."
+
+[[components]]
+id = "simple-list"
+title = "Simple list"
+summary = "Scroll through many strings"
+purpose = "LazyColumn shows a long list and only draws the rows you can see. In Views the same job is done by a RecyclerView with an Adapter."
+when = [
+  "Use it for any list that can grow longer than the screen.",
+  "Add HorizontalDivider between rows when they look crowded.",
+]
+avoid = [
+  "A Column with scrolling for long lists; it builds every row at once.",
+]
+docs = "https://developer.android.com/develop/ui/compose/lists"
+file = "Lists.kt"
+variants = [
+  { id = "basic", title = "Basic", function = "FruitLazyColumnSample", note = "items() turns a list into rows.", xml = "xml/list_recycler.xml" },
+  { id = "dividers", title = "With dividers", function = "DividerLazyColumnSample", note = "A thin line after every row.", xml = "xml/list_divider.xml" },
+]
+
+[[components]]
+id = "list-row"
+title = "List row"
+summary = "An icon, a title and a subtitle"
+purpose = "A list row is one line of a list with a leading icon, a main text and a smaller text below it. ListItem gives you this layout ready made."
+when = [
+  "Use it for settings, contacts and menus.",
+  "Put several rows in a LazyColumn to build a whole screen.",
+]
+avoid = [
+  "Packing long paragraphs into the subtitle.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/list-item"
+file = "Lists.kt"
+variants = [
+  { id = "single", title = "Single row", function = "IconRowSample", note = "ListItem with headline, supporting text and an icon.", xml = "xml/list_row_icon.xml" },
+  { id = "settings", title = "Settings list", function = "SettingsListSample", note = "Several rows with dividers in a LazyColumn." },
+]
+
+[[components]]
+id = "lazy-row"
+title = "Horizontal list"
+summary = "Swipe sideways through chips"
+purpose = "LazyRow is a list that scrolls sideways. It suits chips, tags and small cards."
+when = [
+  "Use it for topics, filters or featured items.",
+  "Add contentPadding so the first item does not touch the edge.",
+]
+avoid = [
+  "Hiding important actions off-screen where people may never swipe.",
+]
+docs = "https://developer.android.com/develop/ui/compose/lists"
+file = "Lists.kt"
+variants = [
+  { id = "chips", title = "Chips", function = "ChipsLazyRowSample", note = "SuggestionChip items with space between them.", xml = "xml/list_chips.xml" },
+  { id = "cards", title = "Cards", function = "CardsLazyRowSample", note = "Small cards that scroll sideways." },
+]
+
+[[components]]
+id = "grid"
+title = "Grid"
+summary = "Items in columns and rows"
+purpose = "LazyVerticalGrid lays items out in columns and scrolls up and down. RecyclerView does the same with a GridLayoutManager."
+when = [
+  "Use it for photos, categories and app launchers.",
+]
+avoid = [
+  "Text-heavy items; a list is easier to read.",
+]
+docs = "https://developer.android.com/develop/ui/compose/lists#lazy-grids"
+file = "Lists.kt"
+variants = [
+  { id = "fixed", title = "Three columns", function = "ItemGridSample", note = "GridCells.Fixed(3) makes three equal columns.", xml = "xml/list_grid.xml" },
+]

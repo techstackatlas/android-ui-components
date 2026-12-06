@@ -1,0 +1,99 @@
+id = "layouts"
+title = "Layouts"
+icon = "view_quilt"
+order = 20
+summary = "Place things in a column, a row or a stack, and control the space between them."
+
+[[components]]
+id = "column"
+title = "Column"
+summary = "Stacks things from top to bottom"
+purpose = "A Column puts its children one under the other. It is the layout you will use most for a screen."
+when = [
+  "A form, a list of settings or any content that reads from top to bottom.",
+  "Centring content with verticalArrangement and horizontalAlignment.",
+]
+avoid = [
+  "Very long lists inside a Column; use LazyColumn so only visible items are drawn.",
+]
+docs = "https://developer.android.com/develop/ui/compose/layouts/basics"
+file = "Layouts.kt"
+variants = [
+  { id = "basic", title = "Basic column", function = "ColumnBasicSample", note = "Children are placed one under the other.", xml = "xml/column_basic.xml" },
+  { id = "centered", title = "Centred column", function = "ColumnCenteredSample", note = "SpaceEvenly and CenterHorizontally.", xml = "xml/column_centered.xml" },
+]
+
+[[components]]
+id = "row"
+title = "Row"
+summary = "Places things side by side"
+purpose = "A Row puts its children next to each other from left to right. You choose how they spread out with horizontalArrangement."
+when = [
+  "An icon next to a label, or a button bar.",
+  "A toolbar with a title in the middle and actions on both sides.",
+]
+avoid = [
+  "Too many wide items in one Row; they will go off the screen on small phones.",
+]
+docs = "https://developer.android.com/develop/ui/compose/layouts/basics"
+file = "Layouts.kt"
+variants = [
+  { id = "basic", title = "Basic row", function = "RowBasicSample", note = "Items next to each other with a gap.", xml = "xml/row_basic.xml" },
+  { id = "space-between", title = "Space between", function = "RowSpaceBetweenSample", note = "First and last item go to the edges.", xml = "xml/row_space_between.xml" },
+]
+
+[[components]]
+id = "box"
+title = "Box"
+summary = "Stacks things on top of each other"
+purpose = "A Box draws its children in the same place, so later ones appear on top of earlier ones. Use align to place each child inside it."
+when = [
+  "A badge on top of an icon or a label on top of a picture.",
+  "Placing text in a corner or in the centre of a larger area.",
+]
+avoid = [
+  "Using a Box when the items should sit one after another; use Column or Row.",
+]
+docs = "https://developer.android.com/develop/ui/compose/layouts/basics"
+file = "Layouts.kt"
+variants = [
+  { id = "overlay", title = "Overlay", function = "BoxOverlaySample", note = "A second box drawn over the first.", xml = "xml/box_overlay.xml" },
+  { id = "alignment", title = "Alignment", function = "BoxAlignmentSample", note = "align puts a child in a corner or the centre.", xml = "xml/box_alignment.xml" },
+]
+
+[[components]]
+id = "weight"
+title = "Weight"
+summary = "Shares the free space"
+purpose = "The weight modifier splits the space left in a Row or Column between children. A child with weight 2 gets twice as much as one with weight 1."
+when = [
+  "Equal columns or a bar split in proportions.",
+  "Making one item fill the space that is left.",
+]
+avoid = [
+  "Using weight outside a Row or Column; it only works there.",
+]
+docs = "https://developer.android.com/develop/ui/compose/layouts/basics"
+file = "Layouts.kt"
+variants = [
+  { id = "row", title = "Weight in a row", function = "WeightRowSample", note = "Widths in the ratio 1 to 2 to 1.", xml = "xml/weight_row.xml" },
+]
+
+[[components]]
+id = "spacing"
+title = "Spacing"
+summary = "Gaps and padding between things"
+purpose = "Spacing keeps content from feeling cramped. Use padding for space around or inside a layout, spacedBy for an even gap between children, and Spacer for a single gap."
+when = [
+  "Arrangement.spacedBy for the same gap between all children.",
+  "A Spacer when you need one gap in one place.",
+]
+avoid = [
+  "Many different gap sizes; pick a few (8, 16, 24 dp) and reuse them.",
+]
+docs = "https://developer.android.com/develop/ui/compose/layouts/basics"
+file = "Layouts.kt"
+variants = [
+  { id = "spaced-by", title = "spacedBy", function = "SpacedByColumnSample", note = "The same 12 dp gap between all children.", xml = "xml/spacing_spaced_by.xml" },
+  { id = "spacer-padding", title = "Spacer and padding", function = "SpacerPaddingSample", note = "Padding inside, Spacer between.", xml = "xml/spacing_spacer_padding.xml" },
+]

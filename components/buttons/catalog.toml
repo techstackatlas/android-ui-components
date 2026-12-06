@@ -1,0 +1,68 @@
+id = "buttons"
+title = "Buttons"
+icon = "smart_button"
+order = 30
+summary = "Tap targets: filled, outlined and text buttons, icon buttons and floating action buttons."
+
+[[components]]
+id = "button"
+title = "Button"
+summary = "Starts an action with one tap"
+purpose = "A button lets people do something: save, send, buy. Material 3 has filled, outlined and text buttons; the more important the action, the stronger the style."
+when = [
+  "Filled for the one main action on a screen (Save changes).",
+  "Outlined for a second action next to a filled one (Cancel).",
+  "Text for the quietest actions, like links in dialogs (Learn more).",
+]
+avoid = [
+  "Several filled buttons on one screen; people can't tell which one matters.",
+  "Vague labels like OK; say what happens, for example Save changes.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/button"
+file = "Buttons.kt"
+variants = [
+  { id = "filled", title = "Button", function = "FilledButtonSample", note = "The main action on a screen.", xml = "xml/button_filled.xml" },
+  { id = "outlined", title = "OutlinedButton", function = "OutlinedButtonSample", note = "A calmer button with an outline.", xml = "xml/button_outlined.xml" },
+  { id = "text", title = "TextButton", function = "TextButtonSample", note = "Text only, for the least important action.", xml = "xml/button_text.xml" },
+  { id = "with-icon", title = "With icon", function = "ButtonWithIconSample", note = "An icon before the label.", xml = "xml/button_with_icon.xml" },
+  { id = "pair", title = "Button pair", function = "ButtonRowSample", note = "Outlined Cancel next to a filled Save.", xml = "xml/button_pair.xml" },
+]
+
+[[components]]
+id = "icon-button"
+title = "IconButton"
+summary = "A tappable icon without a label"
+purpose = "An IconButton is a small round tap target around an icon. It is good for simple actions everybody knows, like Like or Share."
+when = [
+  "App bars and list rows where space is tight.",
+  "Toggles such as a heart that fills when tapped.",
+]
+avoid = [
+  "Icons whose meaning is unclear; add a text label or a Button instead.",
+  "Leaving out contentDescription; screen readers need it.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/icon-button"
+file = "Buttons.kt"
+variants = [
+  { id = "like", title = "Like toggle", function = "LikeIconButtonSample", note = "Tap to switch between outline and filled heart.", xml = "xml/icon_button_like.xml" },
+]
+
+[[components]]
+id = "fab"
+title = "Floating action button"
+summary = "The main action, floating above the screen"
+purpose = "A floating action button (FAB) sits above the content, usually at the bottom right, for the one action people come to the screen to do. The extended version adds a text label."
+when = [
+  "One clear main action on a screen, like New note.",
+  "Extended FAB when an icon alone would not be clear.",
+]
+avoid = [
+  "More than one FAB on a screen.",
+  "Minor actions such as Settings.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/fab"
+file = "Buttons.kt"
+variants = [
+  { id = "fab", title = "FloatingActionButton", function = "FloatingActionButtonSample", note = "A round button with just an icon.", xml = "xml/fab_basic.xml" },
+  { id = "extended", title = "Extended", function = "ExtendedFabSample", note = "Icon and label together.", xml = "xml/fab_extended.xml" },
+]

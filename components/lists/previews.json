@@ -1,0 +1,441 @@
+{
+ "simple-list/basic": {
+  "type": "column",
+  "scroll": true,
+  "fill": true,
+  "height": 260,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "text",
+    "text": "Apple",
+    "padding": 16
+   },
+   {
+    "type": "text",
+    "text": "Banana",
+    "padding": 16
+   },
+   {
+    "type": "text",
+    "text": "Cherry",
+    "padding": 16
+   },
+   {
+    "type": "text",
+    "text": "Grape",
+    "padding": 16
+   },
+   {
+    "type": "text",
+    "text": "Lemon",
+    "padding": 16
+   },
+   {
+    "type": "text",
+    "text": "Mango",
+    "padding": 16
+   },
+   {
+    "type": "text",
+    "text": "Orange",
+    "padding": 16
+   },
+   {
+    "type": "text",
+    "text": "Pear",
+    "padding": 16
+   }
+  ]
+ },
+ "simple-list/dividers": {
+  "type": "column",
+  "scroll": true,
+  "fill": true,
+  "height": 260,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "text",
+    "text": "Buy milk",
+    "padding": 16
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "text",
+    "text": "Call Sam",
+    "padding": 16
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "text",
+    "text": "Read a chapter",
+    "padding": 16
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "text",
+    "text": "Water the plants",
+    "padding": 16
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "text",
+    "text": "Plan the trip",
+    "padding": 16
+   },
+   {
+    "type": "divider"
+   }
+  ]
+ },
+ "list-row/single": {
+  "type": "list_item",
+  "headline": "Notifications",
+  "supporting": "Choose which alerts you get",
+  "leading": "notifications"
+ },
+ "list-row/settings": {
+  "type": "column",
+  "scroll": true,
+  "fill": true,
+  "height": 260,
+  "crossAlign": "stretch",
+  "children": [
+   {
+    "type": "list_item",
+    "headline": "Account",
+    "supporting": "Name and photo",
+    "leading": "person"
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "list_item",
+    "headline": "Notifications",
+    "supporting": "Sounds and alerts",
+    "leading": "notifications"
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "list_item",
+    "headline": "Messages",
+    "supporting": "Inbox and replies",
+    "leading": "email"
+   },
+   {
+    "type": "divider"
+   },
+   {
+    "type": "list_item",
+    "headline": "General",
+    "supporting": "Language and theme",
+    "leading": "settings"
+   },
+   {
+    "type": "divider"
+   }
+  ]
+ },
+ "lazy-row/chips": {
+  "type": "row",
+  "scroll": true,
+  "contentPadding": 16,
+  "gap": 8,
+  "children": [
+   {
+    "type": "chip",
+    "text": "Kotlin"
+   },
+   {
+    "type": "chip",
+    "text": "Compose"
+   },
+   {
+    "type": "chip",
+    "text": "XML"
+   },
+   {
+    "type": "chip",
+    "text": "Gradle"
+   },
+   {
+    "type": "chip",
+    "text": "Room"
+   },
+   {
+    "type": "chip",
+    "text": "Retrofit"
+   },
+   {
+    "type": "chip",
+    "text": "Testing"
+   }
+  ]
+ },
+ "lazy-row/cards": {
+  "type": "row",
+  "scroll": true,
+  "contentPadding": 16,
+  "gap": 12,
+  "children": [
+   {
+    "type": "card",
+    "child": {
+     "type": "box",
+     "height": 100,
+     "padding": 16,
+     "contentAlign": "center",
+     "children": [
+      {
+       "type": "text",
+       "text": "Lesson 1",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   },
+   {
+    "type": "card",
+    "child": {
+     "type": "box",
+     "height": 100,
+     "padding": 16,
+     "contentAlign": "center",
+     "children": [
+      {
+       "type": "text",
+       "text": "Lesson 2",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   },
+   {
+    "type": "card",
+    "child": {
+     "type": "box",
+     "height": 100,
+     "padding": 16,
+     "contentAlign": "center",
+     "children": [
+      {
+       "type": "text",
+       "text": "Lesson 3",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   },
+   {
+    "type": "card",
+    "child": {
+     "type": "box",
+     "height": 100,
+     "padding": 16,
+     "contentAlign": "center",
+     "children": [
+      {
+       "type": "text",
+       "text": "Lesson 4",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   },
+   {
+    "type": "card",
+    "child": {
+     "type": "box",
+     "height": 100,
+     "padding": 16,
+     "contentAlign": "center",
+     "children": [
+      {
+       "type": "text",
+       "text": "Lesson 5",
+       "style": "titleMedium"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "grid/fixed": {
+  "type": "grid",
+  "columns": 3,
+  "height": 260,
+  "contentPadding": 8,
+  "gap": 8,
+  "itemHeight": 72,
+  "children": [
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 1",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 2",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 3",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 4",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 5",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 6",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 7",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 8",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 9",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 10",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 11",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   },
+   {
+    "type": "box",
+    "color": "primaryContainer",
+    "radius": 12,
+    "contentAlign": "center",
+    "children": [
+     {
+      "type": "text",
+      "text": "Item 12",
+      "textColor": "onPrimaryContainer"
+     }
+    ]
+   }
+  ]
+ }
+}

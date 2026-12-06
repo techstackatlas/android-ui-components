@@ -1,0 +1,62 @@
+id = "inputs"
+title = "Inputs"
+icon = "text_fields"
+order = 40
+summary = "Text boxes where people type a name, an email, a number or a password."
+
+[[components]]
+id = "text-field"
+title = "Text field"
+summary = "Let people type a value"
+purpose = "A text field lets people type text into your app. Compose has a filled TextField and an OutlinedTextField; in Views you use TextInputLayout with a TextInputEditText."
+when = [
+  "Use filled on plain screens and outlined when you want a lighter look.",
+  "Add a label so people know what to type, and a placeholder for an example.",
+  "Use a leading icon to give the field a visual hint.",
+]
+avoid = [
+  "Using only a placeholder as the label, because it disappears while typing.",
+]
+docs = "https://developer.android.com/develop/ui/compose/text/user-input"
+file = "Inputs.kt"
+variants = [
+  { id = "filled", title = "Filled", function = "BasicFilledTextFieldSample", note = "TextField with a label and a placeholder.", xml = "xml/text_filled.xml" },
+  { id = "outlined", title = "Outlined", function = "BasicOutlinedTextFieldSample", note = "OutlinedTextField draws a border around the text.", xml = "xml/text_outlined.xml" },
+  { id = "icon", title = "With an icon", function = "EmailIconTextFieldSample", note = "A leading icon and an email keyboard.", xml = "xml/text_email_icon.xml" },
+]
+
+[[components]]
+id = "number-field"
+title = "Number field"
+summary = "Open a number keyboard"
+purpose = "Some fields only make sense with digits, like an age or a quantity. Set the keyboard type so the phone shows a number pad."
+when = [
+  "Use it for ages, amounts and other values that are only digits.",
+  "Filter the typed text so letters never get into the state.",
+]
+avoid = [
+  "Using it for phone numbers or codes with spaces; those need other keyboard types.",
+]
+docs = "https://developer.android.com/develop/ui/compose/text/user-input"
+file = "Inputs.kt"
+variants = [
+  { id = "number", title = "Number keyboard", function = "NumberKeyboardTextFieldSample", note = "KeyboardType.Number plus a digits-only filter.", xml = "xml/text_number.xml" },
+]
+
+[[components]]
+id = "password-field"
+title = "Password field"
+summary = "Hide typed text with a toggle"
+purpose = "A password field shows dots instead of letters. A small eye button lets people check what they typed."
+when = [
+  "Use it for passwords and other secrets.",
+  "Always add a show/hide button, because typos are hard to spot.",
+]
+avoid = [
+  "Hiding the text with no way to show it again.",
+]
+docs = "https://developer.android.com/develop/ui/compose/text/user-input"
+file = "Inputs.kt"
+variants = [
+  { id = "toggle", title = "With show/hide", function = "PasswordToggleTextFieldSample", note = "The eye icon swaps the visual transformation.", xml = "xml/text_password.xml" },
+]

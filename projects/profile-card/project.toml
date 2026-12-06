@@ -1,0 +1,22 @@
+title = "Profile card"
+icon = "person"
+order = 20
+level = "Beginner"
+summary = "A business-card style screen with an initials avatar, a name, three contact rows and two buttons"
+file = "ProfileCardScreen.kt"
+function = "ProfileCardScreen"
+learn = [
+  "Stack things with Column and line them up with Row.",
+  "Draw a circle avatar with a Box, a background and CircleShape.",
+  "Write a small composable once (InfoRow) and use it three times.",
+  "Add buttons with onClick, the first step towards a real app.",
+]
+uses = ["Box", "Card", "Column", "Row", "Icon", "Text", "Button", "OutlinedButton"]
+steps = [
+  "Center a Card on the screen with a Box.",
+  "Put a Column inside the card and center its content.",
+  "Draw the avatar: a Box with a circle background and the initials.",
+  "Add the name and the job title below it.",
+  "Write InfoRow (an icon and a text) and use it for phone, email and location.",
+  "Finish with a Message button and a Follow button in a Row.",
+]

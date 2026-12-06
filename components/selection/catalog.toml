@@ -1,0 +1,78 @@
+id = "selection"
+title = "Selection"
+icon = "check_box"
+order = 50
+summary = "Checkboxes, switches, radio buttons and sliders for letting people choose."
+
+[[components]]
+id = "checkbox"
+title = "Checkbox"
+summary = "Tick one or more options"
+purpose = "A checkbox is a small box that is either ticked or not. Each checkbox works on its own, so people can tick as many as they like."
+when = [
+  "Use it for options that can be on or off, like accepting terms.",
+  "Use several checkboxes when people may pick more than one item.",
+]
+avoid = [
+  "Using checkboxes when only one choice is allowed; use radio buttons.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/checkbox"
+file = "Selection.kt"
+variants = [
+  { id = "terms", title = "With a label", function = "TermsCheckboxSample", note = "A Checkbox and a Text side by side in a Row.", xml = "xml/checkbox_terms.xml" },
+  { id = "group", title = "Two options", function = "TwoCheckboxesSample", note = "Each checkbox keeps its own state.", xml = "xml/checkbox_two.xml" },
+]
+
+[[components]]
+id = "switch"
+title = "Switch"
+summary = "Turn a setting on or off"
+purpose = "A switch flips a setting on or off, and the change usually takes effect straight away."
+when = [
+  "Use it for settings, like dark mode or notifications.",
+]
+avoid = [
+  "Using it in a form that needs a Save button; a checkbox fits better there.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/switch"
+file = "Selection.kt"
+variants = [
+  { id = "label", title = "With a label", function = "DarkModeSwitchSample", note = "Text on the left, Switch on the right.", xml = "xml/switch_dark_mode.xml" },
+]
+
+[[components]]
+id = "radio-button"
+title = "Radio buttons"
+summary = "Pick exactly one option"
+purpose = "Radio buttons show a short list of options where only one can be chosen at a time."
+when = [
+  "Use them for two to five options that people should compare.",
+  "Make the whole row clickable, not just the small circle.",
+]
+avoid = [
+  "Long lists; a dropdown menu takes less space.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/radio-button"
+file = "Selection.kt"
+variants = [
+  { id = "group", title = "Radio group", function = "SizeRadioGroupSample", note = "One state variable holds the selected option.", xml = "xml/radio_sizes.xml" },
+]
+
+[[components]]
+id = "slider"
+title = "Slider"
+summary = "Choose a value on a range"
+purpose = "A slider lets people drag a thumb to pick a number between a minimum and a maximum."
+when = [
+  "Use it for volume, brightness and other values where roughly right is fine.",
+  "Show the current value in a Text so people know what they picked.",
+]
+avoid = [
+  "Exact values like a year; a text field is easier.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/slider"
+file = "Selection.kt"
+variants = [
+  { id = "value", title = "With value text", function = "VolumeSliderSample", note = "A Float state shown in a Text above the slider.", xml = "xml/slider_volume.xml" },
+  { id = "steps", title = "With steps", function = "StepsSliderSample", note = "steps = 3 gives five stops from 1 to 5.", xml = "xml/slider_steps.xml" },
+]

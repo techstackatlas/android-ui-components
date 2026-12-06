@@ -1,0 +1,38 @@
+title = "Run your app"
+icon = "phone_android"
+order = 30
+summary = "Start your app on an emulator or on your own phone"
+
+[[items]]
+id = "device-manager"
+title = "Create an emulator"
+what = "The emulator is a virtual Android phone on your computer. Device Manager creates and starts them."
+when = ["You want to run your app without a phone, or try another screen size or Android version."]
+how = ["Open View › Tool Windows › Device Manager.", "Click + (Create Virtual Device), pick a phone such as Pixel, and a recent system image.", "Finish, then press the play button next to it to start it."]
+docs = "https://developer.android.com/studio/run/emulator"
+
+[[items]]
+id = "run"
+title = "The Run button"
+what = "Builds your app, installs it on the device picked in the toolbar and opens it."
+when = ["Every time you want to try your app on a device."]
+how = ["Pick the emulator or phone in the device menu of the toolbar.", "Click the green Run (▶) button.", "After small changes, the Apply Changes button updates the running app faster."]
+shortcut = "Shift+F10"
+shortcut_mac = "⌃R"
+docs = "https://developer.android.com/studio/run"
+
+[[items]]
+id = "emulator-controls"
+title = "Emulator controls"
+what = "Buttons next to the emulator: power, volume, rotate, back, home, screenshot, and More (…) for location, battery, network and sensors."
+when = ["Testing rotation, the back button, a low battery or a fake location."]
+how = ["Use the toolbar of the Running Devices window (or the emulator window).", "Click … for extended controls such as Location and Battery."]
+docs = "https://developer.android.com/studio/run/emulator-extended-controls"
+
+[[items]]
+id = "own-phone"
+title = "Run on your own phone"
+what = "Your real phone can run the app too, over USB or Wi-Fi, once developer options are on."
+when = ["Checking speed, the camera or touch on real hardware."]
+how = ["On the phone: Settings › About phone, tap Build number seven times.", "In Developer options, turn on USB debugging (or Wireless debugging).", "Connect it, allow the computer on the phone, and pick it in the device menu."]
+docs = "https://developer.android.com/studio/run/device"

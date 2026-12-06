@@ -1,0 +1,33 @@
+{
+ "text-field/filled": {
+  "type": "text_field",
+  "label": "Your name",
+  "placeholder": "Ada Lovelace"
+ },
+ "text-field/outlined": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "City",
+  "placeholder": "Berlin"
+ },
+ "text-field/icon": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "Email address",
+  "leading": "email",
+  "keyboard": "email"
+ },
+ "number-field/number": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "Age",
+  "keyboard": "number",
+  "digitsOnly": true
+ },
+ "password-field/toggle": {
+  "type": "text_field",
+  "variant": "outlined",
+  "label": "Password",
+  "password": true
+ }
+}

@@ -1,0 +1,84 @@
+id = "text-and-images"
+title = "Text and images"
+icon = "image"
+order = 10
+summary = "Show words, icons, pictures and round avatars on screen."
+
+[[components]]
+id = "text"
+title = "Text"
+summary = "Shows words on the screen"
+purpose = "Text draws a string. Use the styles from MaterialTheme.typography so your app has a clear, consistent look."
+when = [
+  "Titles, body copy and small labels: pick a style such as headlineMedium or bodyMedium.",
+  "Highlighting a word or message with bold or a theme colour.",
+  "Long text in a list or card: limit the lines with maxLines and add an ellipsis.",
+]
+avoid = [
+  "Setting fontSize in sp everywhere; theme styles keep sizes consistent.",
+  "Hard-coded colours; theme colours also work in dark mode.",
+]
+docs = "https://developer.android.com/develop/ui/compose/text/style-text"
+file = "TextAndImages.kt"
+variants = [
+  { id = "styles", title = "Typography styles", function = "TypographyStylesSample", note = "Headline, title, body and label styles.", xml = "xml/text_styles.xml" },
+  { id = "bold-colour", title = "Bold and colour", function = "BoldColourTextSample", note = "Weight and theme colours add emphasis.", xml = "xml/text_bold_colour.xml" },
+  { id = "ellipsis", title = "Max lines", function = "EllipsisTextSample", note = "Cut long text after two lines with ...", xml = "xml/text_ellipsis.xml" },
+]
+
+[[components]]
+id = "icon"
+title = "Icon"
+summary = "A small Material symbol"
+purpose = "Icon draws a vector symbol, such as the ones in Icons.Filled. You can change its colour with tint and its size with a modifier."
+when = [
+  "Next to a label to make its meaning quicker to spot.",
+  "Inside buttons, app bars and list items.",
+]
+avoid = [
+  "Icons with no label when their meaning is unclear.",
+  "Forgetting contentDescription when the icon is the only clue for screen readers.",
+]
+docs = "https://developer.android.com/develop/ui/compose/graphics/images/material"
+file = "TextAndImages.kt"
+variants = [
+  { id = "basic", title = "Material icons", function = "MaterialIconsSample", note = "Pick icons from Icons.Filled.", xml = "xml/icon_basic.xml" },
+  { id = "tint-size", title = "Tint and size", function = "TintedIconSample", note = "tint sets the colour, size sets the width and height.", xml = "xml/icon_tint_size.xml" },
+]
+
+[[components]]
+id = "image"
+title = "Image"
+summary = "Shows a picture or vector"
+purpose = "Image draws a picture. In this sample it draws a vector icon inside a rounded, coloured square, which is a good placeholder until you have a real photo."
+when = [
+  "Showing a drawable, a vector or a photo on the screen.",
+  "A placeholder while the real picture is not ready.",
+]
+avoid = [
+  "Large photos without a size limit; they slow down the screen.",
+]
+docs = "https://developer.android.com/develop/ui/compose/graphics/images/loading"
+file = "TextAndImages.kt"
+variants = [
+  { id = "vector", title = "Vector placeholder", function = "VectorImageSample", note = "A vector on a rounded coloured square.", xml = "xml/image_vector.xml" },
+]
+
+[[components]]
+id = "avatar"
+title = "Avatar"
+summary = "A round picture of a person"
+purpose = "An avatar is a circle with a person's initials or picture. Compose has no Avatar widget, so you build one by clipping a Box or Icon with CircleShape."
+when = [
+  "Profile screens, comments and chat lists.",
+  "Initials when the person has no photo.",
+]
+avoid = [
+  "Initials longer than two letters; they don't fit in the circle.",
+]
+docs = "https://developer.android.com/develop/ui/compose/graphics/draw/shapes"
+file = "TextAndImages.kt"
+variants = [
+  { id = "initials", title = "Initials", function = "InitialsAvatarSample", note = "Two letters in a coloured circle.", xml = "xml/avatar_initials.xml" },
+  { id = "icon-row", title = "Icon with name", function = "IconAvatarRowSample", note = "A round icon next to a name and role.", xml = "xml/avatar_icon_row.xml" },
+]

@@ -1,0 +1,79 @@
+{
+ "alert-dialog/save-changes": {
+  "type": "dialog",
+  "title": "Save changes?",
+  "text": "You have changes that are not saved yet.",
+  "confirm": "Save",
+  "dismiss": "Discard"
+ },
+ "alert-dialog/delete-icon": {
+  "type": "dialog",
+  "icon": "delete",
+  "title": "Delete this photo?",
+  "text": "It will be removed from your gallery.",
+  "confirm": "Delete",
+  "dismiss": "Cancel"
+ },
+ "snackbar/with-action": {
+  "type": "snackbar",
+  "text": "Message deleted",
+  "action": "Undo",
+  "margin": 8
+ },
+ "snackbar/simple": {
+  "type": "snackbar",
+  "text": "Photo saved to gallery",
+  "margin": 8
+ },
+ "progress-indicator/circular": {
+  "type": "column",
+  "width": 320,
+  "padding": 16,
+  "gap": 8,
+  "children": [
+   {
+    "type": "progress",
+    "value": 0.7
+   },
+   {
+    "type": "text",
+    "text": "Uploading... 70%"
+   }
+  ]
+ },
+ "progress-indicator/linear": {
+  "type": "column",
+  "width": 320,
+  "padding": 16,
+  "gap": 8,
+  "children": [
+   {
+    "type": "text",
+    "text": "Downloading level 3"
+   },
+   {
+    "type": "progress",
+    "variant": "linear",
+    "value": 0.4,
+    "width": 280
+   }
+  ]
+ },
+ "progress-indicator/indeterminate": {
+  "type": "column",
+  "width": 320,
+  "padding": 16,
+  "gap": 8,
+  "children": [
+   {
+    "type": "text",
+    "text": "Loading your feed"
+   },
+   {
+    "type": "progress",
+    "variant": "linear",
+    "width": 280
+   }
+  ]
+ }
+}

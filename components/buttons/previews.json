@@ -1,0 +1,67 @@
+{
+ "button/filled": {
+  "type": "button",
+  "text": "Save changes",
+  "margin": 16
+ },
+ "button/outlined": {
+  "type": "button",
+  "variant": "outlined",
+  "text": "Cancel",
+  "margin": 16
+ },
+ "button/text": {
+  "type": "button",
+  "variant": "text",
+  "text": "Learn more",
+  "margin": 16
+ },
+ "button/with-icon": {
+  "type": "button",
+  "icon": "add",
+  "text": "Add to cart",
+  "margin": 16
+ },
+ "button/pair": {
+  "type": "row",
+  "padding": 16,
+  "gap": 8,
+  "children": [
+   {
+    "type": "button",
+    "variant": "outlined",
+    "text": "Cancel"
+   },
+   {
+    "type": "button",
+    "text": "Save"
+   }
+  ]
+ },
+ "icon-button/like": {
+  "type": "icon_button",
+  "state": {
+   "liked": false
+  },
+  "margin": 16,
+  "icon": {
+   "if": "liked",
+   "then": "favorite",
+   "else": "favorite_border"
+  },
+  "onTap": {
+   "toggle": "liked"
+  }
+ },
+ "fab/fab": {
+  "type": "fab",
+  "icon": "add",
+  "margin": 16
+ },
+ "fab/extended": {
+  "type": "fab",
+  "icon": "edit",
+  "text": "Compose",
+  "margin": 16
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "scaffold/top-bar": {
+  "type": "scaffold",
+  "width": 320,
+  "height": 260,
+  "body": {
+   "type": "text",
+   "text": "Nothing here yet",
+   "padding": 16
+  },
+  "topBar": {
+   "type": "top_app_bar",
+   "title": "My notes"
+  }
+ },
+ "scaffold/fab": {
+  "type": "scaffold",
+  "width": 320,
+  "height": 280,
+  "fab": {
+   "type": "fab",
+   "icon": "add"
+  },
+  "body": {
+   "type": "text",
+   "text": "Tap + to write a note",
+   "padding": 16
+  },
+  "topBar": {
+   "type": "top_app_bar",
+   "title": "My notes"
+  }
+ },
+ "top-app-bar/back-actions": {
+  "type": "scaffold",
+  "width": 320,
+  "height": 260,
+  "body": {
+   "type": "text",
+   "text": "Pancakes with berries",
+   "padding": 16
+  },
+  "topBar": {
+   "type": "top_app_bar",
+   "variant": "center",
+   "title": "Recipe",
+   "nav": "arrow_back",
+   "actions": [
+    "share",
+    "more_vert"
+   ]
+  }
+ },
+ "top-app-bar/centered-search": {
+  "type": "scaffold",
+  "width": 320,
+  "height": 260,
+  "body": {
+   "type": "text",
+   "text": "Picked for you today",
+   "padding": 16
+  },
+  "topBar": {
+   "type": "top_app_bar",
+   "variant": "center",
+   "title": "Discover",
+   "actions": [
+    "search"
+   ]
+  }
+ },
+ "navigation-bar/three-items": {
+  "type": "scaffold",
+  "width": 320,
+  "height": 280,
+  "state": {
+   "tab": "Home"
+  },
+  "bottomBar": {
+   "type": "navigation_bar",
+   "bind": "tab",
+   "items": [
+    {
+     "icon": "home",
+     "label": "Home"
+    },
+    {
+     "icon": "favorite",
+     "label": "Favorites"
+    },
+    {
+     "icon": "person",
+     "label": "Profile"
+    }
+   ]
+  },
+  "body": {
+   "type": "text",
+   "text": "You are on: {tab}",
+   "padding": 16
+  }
+ }
+}

@@ -1,0 +1,64 @@
+id = "app-structure"
+title = "App structure"
+icon = "phone_android"
+order = 80
+summary = "The frame of a screen: top bar, floating button and bottom navigation."
+
+[[components]]
+id = "scaffold"
+title = "Scaffold with top bar and FAB"
+summary = "The basic layout of a screen"
+purpose = "Scaffold gives your screen its standard layout. It places a top bar, a floating action button and a bottom bar for you, and hands your content the padding it needs so nothing hides behind them."
+when = [
+  "Almost every screen: start with Scaffold and put your content inside.",
+  "Add a floating action button for the one main action of the screen, like writing a new note.",
+]
+avoid = [
+  "More than one floating action button on a screen.",
+  "Forgetting the padding that Scaffold passes to your content: the top bar will cover it.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/scaffold"
+file = "AppStructure.kt"
+variants = [
+  { id = "top-bar", title = "Top bar", function = "ScaffoldTopBarSample", note = "A Scaffold with a TopAppBar and some content.", xml = "xml/scaffold_top_bar.xml" },
+  { id = "fab", title = "Top bar and FAB", function = "ScaffoldFabSample", note = "The floating button sits in the bottom corner.", xml = "xml/scaffold_fab.xml" },
+]
+
+[[components]]
+id = "top-app-bar"
+title = "Top app bar"
+summary = "Title, back arrow and actions"
+purpose = "The top app bar shows where you are and what you can do. It can hold a back arrow on the left and a few action icons on the right."
+when = [
+  "Show a back arrow on screens that were opened from another screen.",
+  "Put one to three important actions on the right, and the rest in a more options menu.",
+]
+avoid = [
+  "Long titles: they get cut off.",
+  "More than three action icons: they will not fit on a small phone.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/app-bars"
+file = "AppStructure.kt"
+variants = [
+  { id = "back-actions", title = "Back arrow and actions", function = "BackArrowTopBarSample", note = "A centered title with a back arrow, share and more options.", xml = "xml/top_bar_back.xml" },
+  { id = "centered-search", title = "Centered title with search", function = "CenteredTitleSearchSample", note = "A main screen with one action on the right." },
+]
+
+[[components]]
+id = "navigation-bar"
+title = "Bottom navigation bar"
+summary = "Switch between 3 main screens"
+purpose = "The navigation bar sits at the bottom of the screen and lets people jump between the main parts of your app. Each item has an icon and a short label, and the current one is highlighted."
+when = [
+  "Apps with three to five main sections, like Home, Favorites and Profile.",
+  "Keep the labels short, one word if possible.",
+]
+avoid = [
+  "Fewer than three items: use tabs or buttons instead.",
+  "Using it for actions: items should be places, not things to do.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/navigation-bar"
+file = "AppStructure.kt"
+variants = [
+  { id = "three-items", title = "Three items", function = "BottomNavigationBarSample", note = "Tap an item and the text above changes.", xml = "xml/bottom_nav.xml" },
+]

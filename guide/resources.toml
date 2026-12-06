@@ -1,0 +1,36 @@
+title = "Texts, icons and colours"
+icon = "palette"
+order = 50
+summary = "Add your own texts, icons, app icon and theme colours"
+
+[[items]]
+id = "strings"
+title = "String resources"
+what = "res/values/strings.xml holds your app's texts. Code reads them with stringResource(R.string.name), and the app can be translated later."
+when = ["Every text the user sees, instead of typing it right in the code."]
+how = ["Open res/values/strings.xml and add <string name=\"welcome\">Welcome!</string>.", "In Compose, write Text(stringResource(R.string.welcome)).", "Use the Translations Editor (right-click strings.xml) to add languages."]
+docs = "https://developer.android.com/guide/topics/resources/string-resource"
+
+[[items]]
+id = "vector-asset"
+title = "Vector Asset Studio"
+what = "Adds Material icons or your own SVG files to res/drawable as vector drawables that stay sharp at any size."
+when = ["You need an icon that isn't in Icons.Filled, or your own logo."]
+how = ["Right-click res › New › Vector Asset.", "Pick a Clip art icon, or Local file for an SVG, then Next and Finish.", "Use it with painterResource(R.drawable.ic_name)."]
+docs = "https://developer.android.com/studio/write/vector-asset-studio"
+
+[[items]]
+id = "app-icon"
+title = "Image Asset Studio (app icon)"
+what = "Creates your app's launcher icon in every size Android needs, including the adaptive and themed icon."
+when = ["Replacing the default green Android icon with your own."]
+how = ["Right-click res › New › Image Asset.", "Pick your foreground picture and a background colour, check the preview shapes, then Finish."]
+docs = "https://developer.android.com/studio/write/create-app-icons"
+
+[[items]]
+id = "theme"
+title = "Theme colours"
+what = "ui/theme/Color.kt and Theme.kt hold your app's colours and typography. Components read them from MaterialTheme, so one change restyles the whole app."
+when = ["Giving the app your own brand colour, or fixing dark mode."]
+how = ["Open ui/theme/Color.kt and change the primary colour.", "Use MaterialTheme.colorScheme.primary in code instead of fixed colours.", "Try the Material Theme Builder to make a full light and dark palette."]
+docs = "https://developer.android.com/develop/ui/compose/designsystems/material3"

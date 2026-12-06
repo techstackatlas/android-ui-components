@@ -1,0 +1,44 @@
+id = "cards"
+title = "Cards"
+icon = "dashboard"
+order = 70
+summary = "Boxes that group related content, from plain cards to a profile card."
+
+[[components]]
+id = "card"
+title = "Card styles"
+summary = "Filled, elevated and outlined cards"
+purpose = "A card is a rounded box that groups related text, images and actions. Material 3 has three styles: filled, elevated with a shadow, and outlined with a border."
+when = [
+  "Use Card for a calm, filled look.",
+  "Use ElevatedCard when the card should stand out from the background.",
+  "Use OutlinedCard on busy screens or when you want a light look.",
+]
+avoid = [
+  "Putting a card inside another card.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/card"
+file = "Cards.kt"
+variants = [
+  { id = "filled", title = "Card", function = "BasicCardSample", note = "The default filled card.", xml = "xml/card_basic.xml" },
+  { id = "elevated", title = "ElevatedCard", function = "ElevatedCardSample", note = "A soft shadow lifts it off the screen.", xml = "xml/card_elevated.xml" },
+  { id = "outlined", title = "OutlinedCard", function = "OutlinedCardSample", note = "A thin border instead of a fill.", xml = "xml/card_outlined.xml" },
+]
+
+[[components]]
+id = "profile-card"
+title = "Profile card"
+summary = "Avatar, name and a button"
+purpose = "A profile card shows who someone is: a round avatar with their initials, a name, a short line and an action button."
+when = [
+  "Use it for user profiles, contacts and authors.",
+  "Show initials when there is no photo.",
+]
+avoid = [
+  "Adding many buttons; keep one clear action.",
+]
+docs = "https://developer.android.com/develop/ui/compose/components/card"
+file = "Cards.kt"
+variants = [
+  { id = "initials", title = "With initials", function = "ProfileCardSample", note = "A circle, a name and a Button in a Row.", xml = "xml/card_profile.xml" },
+]
